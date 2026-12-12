@@ -1,1 +1,1 @@
-# mens-duel
+download the file to play
